@@ -1,0 +1,29 @@
+﻿@page "/"
+@rendermode InteractiveServer
+
+<PageTitle>Home</PageTitle>
+<Board @rendermode="InteractiveServer"
+/>
+
+<style>
+        :root{
+            --board-bg: @BoardColor;
+            --player1: @Player1Color;
+            --player2: @Player2Color;
+        }
+    </style>
+
+<section>
+    <label>Board: <input type="color" @bind="BoardColor" /></label>
+    <label>Player1: <input type="color" @bind=Player1Color /></label>
+    <label>Player2: <input type="color" @bind="Player2Color" /></label>
+</section>
+
+
+@code{
+     private string BoardColor = "#0000FF";
+    private string Player1Color = "#FF0000";
+
+    private string Player2Color = "#0000FF";
+
+}

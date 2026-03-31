@@ -1,0 +1,15 @@
+#Build output
+bin/
+obj/
+
+
+#visual studio
+.vs/
+*.user
+
+# VS code
+.vscode/
+
+#.NET
+*.suo
+*.cache
